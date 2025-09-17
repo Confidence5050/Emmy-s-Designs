@@ -1,0 +1,160 @@
+body {
+    font-family: Montserrat;
+    text-align: center;
+}
+
+
+.container-fluid {
+    padding: 7% 15%;
+}
+
+/* Sections */
+
+.coloured-section {
+    background-color: #212529;
+    color: white; 
+}
+
+.white-section {
+    background-color: white;
+}
+
+.big-heading{
+    font-family: Montserrat, cursive;
+    font-size: 3.5rem;
+    font-weight: bolder;
+    line-height: 1.5;
+}
+
+.h2, h3 {
+    font-family:  Montserrat;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+
+.p {
+    color: grey;
+}
+
+/* Title Section */
+
+#title .container-fluid {
+    padding: 3% 15%;
+    text-align: left;
+}
+
+/* Navigation Bar */ 
+
+.navbar {
+    padding-bottom: 0 0 4.5rem;
+}
+
+.navbar-brand {
+    font-family: Ubuntu;
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+
+.nav-item {
+    padding: 0 18px;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    font-family: Montserrat;
+
+}
+
+/* Buttons */
+
+.Download-button {
+    margin: 5% 3% 5% 0;
+}
+
+/* Image Sections */
+
+.iPhone-image {
+    border-radius: 15%;
+    width: 50%;
+    transform: rotate(25deg);    
+}
+.testimonial-img {
+    width: 50%;
+    border-radius: 10%;
+    margin: 20px;
+}
+
+/* Feature Section*/
+
+#features {
+    position: relative;
+}
+
+.feature-box {
+    padding: 4.5%;
+}
+
+.icon {
+    margin-bottom: 1rem;
+}
+.icon:hover {
+    color: #777c80;
+}
+
+/* Testimonials  Section*/
+
+#testimonials {
+    background-color: #212529;
+}
+
+#press {
+    background-color: #212529;  
+    padding-bottom: 2%;
+}
+
+.press-logo {
+    color: white;
+    width: 13%;
+    margin: 20px 20px 50px;
+}
+
+/* Pricing Section */
+
+#pricing {
+    padding: 100px;
+}
+
+.pricing-column {
+    padding: 3% 2%;
+}
+
+/* CTA Section */
+
+#cta {
+    background-color: #212529;
+    color: white;
+}
+
+
+/* Footer Section */
+
+.social-icon {
+    padding: 20px 20px;
+}
+
+/* Display Properties */
+
+@media  (max-width: 1028px) {
+
+    #title {
+        text-align: center;
+    }
+
+    .iPhone-image {
+        position: static;
+        transform: rotate(0);
+    }
+    
+}
